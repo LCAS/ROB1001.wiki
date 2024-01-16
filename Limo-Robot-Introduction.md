@@ -13,7 +13,7 @@ The robot is connected wirelessly to the lab network (if it is not please ask a 
 
 To enable the robot's touchscreen keyboard, first check if there is a small four-square icon on the desktop's top bar and if yes, select `Show Onboard`. If not, this can be enabled from `Settings` (a "power-cog" icon on the very right side of the top bar)`/System Seetings.../Universal Access/Typing/On Screen Keyboard`.
 
-# Remote connection
+## Remote connection
 - Open the VSC on the lab PC and head to the VNC tab (install `vnc-extension` in the Extensions tab if required). Add limo_IP as a server address and connect. You should now see the robot's desktop on your PC monitor and be able to interact with the robot remotely by typing and using the mouse on your PC!
 
 - Connect to the robot using SSH. In VSC, first, connect to the robot by SSH (install `Remote - SSH` in the Extensions tab if required):
@@ -24,7 +24,7 @@ To enable the robot's touchscreen keyboard, first check if there is a small four
   - Specify remote platform: `Linux` and enter password: `agx`.
 You should be now remotely connected to the robot.
 
-# Build and run the ROS2 container
+## Build and run the ROS2 container
 The ROS2 functionality for the LIMO robots is wrapped up into a docker container which is provided through [limo_ros2](https://github.com/LCAS/limo_ros2) repository. To connect to the docker in VSC, in Explorer (`Ctrl` + `Shift` + `E`) choose `Open Folder` and check if the `limo_ros2` folder exists on the robot.
 
 If yes, scroll down and select that folder from the list. Then pull any potential changes from the `limo_ros2` repository by issuing the `git pull` command from the terminal.
@@ -33,7 +33,7 @@ If no, choose `Clone Repository` instead and provide `https://github.com/LCAS/li
 
 Now, VSC will detect the docker environment in `limo_ros2` and will ask you for the folder to be `Reopen in Container`. This step might take some time to complete if your docker image needs to be pulled first, but after that first time, it should generally not take too long. At the end, your ROS2 docker container is up and running and you can use it as a separate remote machine from VSC.
 
-# Robot bring up
+## Robot bring up
 Now build the ROS2 workspace and launch the robot and its sensors:
 
 - In a new docker terminal (`Ctrl` + `Shift` + `'`): `./build.sh`
