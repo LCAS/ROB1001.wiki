@@ -20,7 +20,7 @@ cd ~/ros2_ws
 colcon build --symlink-install --packages-select rob1001_ros_scripts
 ```
 
-6. Source the ROS2 workspace **you may need to do this everytime you open a new terminal**.
+6. Source the ROS2 workspace **you may need to do this every time you open a new terminal**.
 ```
 source install/setup.bash
 ```
