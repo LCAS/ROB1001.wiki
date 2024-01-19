@@ -1,3 +1,6 @@
+## Installing the ROB1001 ROS Scripts
+This works the same for both the real robots and the simulation.
+
 1. Fork the module GitHub repository to your account.
 
 2. Change to the ROS2 workspace src directory.
@@ -30,3 +33,4 @@ source install/setup.bash
 ros2 pkg list
 ```
 
+## Runing the ROB1001 ROS scripts
