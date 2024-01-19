@@ -7,6 +7,7 @@ If you would like to set up your own PC for working with the robot simulator, fo
 ## Workshop Tasks
 - [[Limo-Robot-Simulation-Introduction]]
 - [[Limo-Robot-Introduction]]
+- [[Run-the-ROB1001-ROS-scripts]]
 
 ## Troubleshooting
 [[Troubleshooting]]
