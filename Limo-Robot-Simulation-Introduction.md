@@ -16,6 +16,8 @@ The simulation runs in a docker container which includes Ubuntu OS, ROS2 and LIM
 
 - Open the remote desktop in the browser.
 
+- Go to https://localhost:6901/ in your browser (Chrome works best). Use username `kasm_user` with password `password` to log in.
+
 - Once you have opened the remote desktop you should have a screen like this.
 
 ![](https://github.com/LCAS/teaching/wiki/docker-desktop.gif)
