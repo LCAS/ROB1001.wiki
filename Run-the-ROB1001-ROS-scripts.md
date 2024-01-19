@@ -23,12 +23,17 @@ cd ~/ros2_ws
 colcon build --symlink-install --packages-select rob1001_ros_scripts
 ```
 
-6. Source the ROS2 workspace **you may need to do this every time you open a new terminal**.
+6. Change to the ROS2 workspace directory
 ```
-source install/setup.bash
+cd ~/ros2_ws
 ```
 
-7. Check that the package was installed, this lists all the installed packages scroll up to see if rob1001_ros_scripts is in the list.
+7. Source the ROS2 workspace **you may need to do this every time you open a new terminal**.
+```
+source ros2_ws/install/setup.bash
+```
+
+8. Check that the package was installed, this lists all the installed packages scroll up to see if rob1001_ros_scripts is in the list.
 ```
 ros2 pkg list
 ```
