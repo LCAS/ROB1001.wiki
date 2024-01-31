@@ -6,7 +6,7 @@ The simulation runs in a docker container which includes Ubuntu OS, ROS2 and LIM
 
 ## Launching the docker enviroment
 
-1. **Start docker**: On the lab PC, start up the provided container using the [following instructions](https://github.com/LCAS/teaching/wiki/Using-the-Docker-Image). 
+1. **Start docker**: On the lab PC, start up the provided container using the [following instructions](https://github.com/LCAS/teaching/wiki/Using-the-Docker-Image/137a657d91c282c54686e013bf58df15afa15d9f). 
 
 - Download the docker-compose file.
 
