@@ -1,4 +1,5 @@
-## Download the rob1001_arduino_code
+## Download the Code
+This may not be necessary if you already have the code downloaded before.
 
 1. Fork the module GitHub repository to your account.
 
@@ -15,6 +16,7 @@ cd ~/ROB1001/rob1001_arduino_code/<arduino_program_name>
 2. Run the Python script within the chosen folder:
 ```
 python3 <python_file_name.py>
+```
 
 ## Running the Arduino programs
 1. Open the Arduino program (with the same name as the Python script) using Arduino IDE.
