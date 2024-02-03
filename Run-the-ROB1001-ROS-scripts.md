@@ -1,4 +1,4 @@
-## Download the code
+## Download the Code
 This works the same for both the real robots and the simulated version in Gazebo.
 
 1. Fork the module GitHub repository to your account.
@@ -8,12 +8,12 @@ This works the same for both the real robots and the simulated version in Gazebo
 git clone https://github.com/<username>/ROB1001.git
 ```
 
-## Running the ROB1001 ROS scripts
+## Running the ROS scripts
 1. Change to the ROS2 workspace src directory.
 ```
 cd ~/ROB1001/rob1001_ros_scripts
 ```
 
-2. Run the scripts, these only work when the Limo robot or simulation is already running ROS.
+2. Run the ROS scripts as normal Python scripts. Please note that this only works when the Limo robot or simulation is already running ROS.
 ```
 python3 <python_file_name.py>
