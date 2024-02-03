@@ -1,5 +1,5 @@
 ## Download the ROB1001 ROS Scripts
-This works the same for both the real robots and the simulation.
+This works the same for both the real robots and the simulated version in Gazebo.
 
 1. Fork the module GitHub repository to your account.
 
