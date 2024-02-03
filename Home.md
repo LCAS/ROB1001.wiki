@@ -10,4 +10,4 @@ If you would like to set up your own PC for working with the robot simulator, fo
 - [[Run-the-ROB1001-ROS-scripts]]
 
 ## Troubleshooting
-[[Troubleshooting]]
+[[Troubleshooting LIMOs]]
