@@ -9,7 +9,7 @@ git clone https://github.com/<username>/ROB1001.git
 ```
 
 ## Running the ROS scripts
-1. Change to the ROS2 workspace src directory.
+1. Change to the directory where you cloned the repository.
 ```
 cd ~/ROB1001/rob1001_ros_scripts
 ```
