@@ -1,6 +1,12 @@
+# Setup
+Follow the instructions to set up the Limo robot simulation here [Limo-Robot-Simulation-Introduction](https://github.com/LCAS/ROB1001/wiki/Limo-Robot-Simulation-Introduction).
+
 # Part 1
 
-Use the scripts in the [ROB1001 repo](https://github.com/LCAS/ROB1001/tree/main/rob1001_ros_scripts) they subscribe to different topics and some publish movement messages to the robot, run the scripts and see what they do and try to understand how they work.
+Use the scripts in the [ROB1001 repository](https://github.com/LCAS/ROB1001/tree/main/rob1001_ros_scripts) they subscribe to different topics and some publish movement messages to the robot, run the scripts and see what they do and try to understand how they work.
+
+Instructions on how to run the Python scripts are here 
+[Run-the-ROB1001-ROS-scripts](https://github.com/LCAS/ROB1001/wiki/Run-the-ROB1001-ROS-scripts)
 
 # Part 2
 
