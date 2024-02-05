@@ -10,5 +10,10 @@ If you would like to set up your own PC for working with the robot simulator (Ga
 - [[Run-the-ROB1001-ROS-scripts]]
 - [[Run the ROB1001 Arduino code]]
 
+## Additional Resources
+- [Linux Terminal Command Cheat Sheet](https://github.com/LCAS/ROB1001/blob/main/documents/Linux%20Command%20Line%20Cheat%20Sheet.pdf)
+- [GitHub Cheat Sheet](https://github.com/LCAS/ROB1001/blob/main/documents/GitHub%20Git%20Cheat%20Sheet.pdf)
+- [ROS2 Cheat Sheet](https://github.com/LCAS/ROB1001/blob/main/documents/ROS2%20Cheat%20Sheet.pdf)
+
 ## Troubleshooting
 [[Troubleshooting LIMOs]]
