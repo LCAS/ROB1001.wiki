@@ -1,7 +1,7 @@
 The goal of this tutorial is to make you familiar with the LIMO robot platform which will be used in future in-class activities. This includes the robot's components and functionality, tools for remote operation, software development and simulation. We are going to use Visual Studio Code (VSC) which will serve as a development platform but also enable remote interaction with the robot. It is a fairly intuitive development environment but you might want to refer to some [docs](https://code.visualstudio.com/docs) if some of the concepts are not very clear.
 
 # 0. Log Robot Usage
-Every time before using the robot please scan the QR code on the box (each one is unique) and log that you are using the robot, so we can log any faults and know when the batteries need charging or replacing.
+Every time before using the robot please scan the QR code on the box and log that you are using the robot, so we can log any faults and know when the batteries need charging or replacing.
 
 # 1. Get to know your LIMO
 - Check the [manufacturer's webpage](https://global.agilex.ai/education/4) and read Sections 1.1-1.6 of the [manual](https://github.com/agilexrobotics/limo-doc/blob/master/Limo%20user%20manual(EN).md) whilst inspecting the real robot and its components.
