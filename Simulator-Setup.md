@@ -5,6 +5,8 @@ Please ensure that all software updates on your Ubuntu OS are completed before c
 ## Docker
 This is probably the easiest option since our docker container includes Ubuntu OS, ROS2 and LIMO robot drivers all pre-installed so after initial deployment the simulator can be used straight away. This setup works best on Linux OS (direct deployment of docker on Windows and MacOS not tested thoroughly) but its performance might be far from optimal on slower PCs. The [detailed instructions](https://github.com/LCAS/ROB1001/wiki/Using-the-Docker-Image) feature a "plain" CPU image that should run anywhere (also on Windows, Mac etc.) [develop/kasm-lcas-jammy.docker-compose.yaml](https://raw.githubusercontent.com/LCAS/kasm-workspaces-core-images/develop/kasm-lcas-jammy.docker-compose.yaml). For improved performance and GPU support, a separate image is provided (requires NVIDIA docker runtime on host) and can be deployed using the following docker-compose file instead: [nvidia_develop/kasm-lcas-jammy.docker-compose.yaml](https://raw.githubusercontent.com/LCAS/kasm-workspaces-core-images/nvidia_develop/kasm-lcas-jammy.docker-compose.yaml).
 
+Optional install [Docker Desktop](https://www.docker.com/products/docker-desktop/) which has a nice user interface showing the containerson your machine and can start and stop the containers.
+
 ## Native
 If a docker installation does not work well for you, or you'd like better performance, you can install the robot simulation software directly on your PC running Ubuntu 22, which works also on VM and when using WSL on Windows (see instructions below).
 
