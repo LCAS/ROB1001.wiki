@@ -60,6 +60,8 @@ Try using as few commands as possible.
 
 # Part 2
 
+Make a fork of the LCAS ROB1001 GitHub repository (if you haven't already) and clone your fork to the home directory of the simulation environment, you make need to fetch the latest updates from the LCAS ROB1001 GitHub repository to your fork.
+
 Use the scripts in the [ROB1001 repository](https://github.com/LCAS/ROB1001/tree/main/rob1001_ros_scripts) they subscribe to different topics and some publish movement messages to the robot, run the scripts and see what they do and try to understand how they work.
 
 Instructions on how to run the Python scripts are here 
