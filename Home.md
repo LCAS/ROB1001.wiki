@@ -4,8 +4,9 @@ Collaboration in Robotics.
 ## Getting Started with LIMOs and ROS
 If you would like to set up your own PC for working with the robot simulator (Gazebo), follow this [installation guide](https://github.com/LCAS/ROB1001/wiki/Simulator-Setup).
 
-## Workshops
-- [[Workshop-Limo-Simulation]]
+## Activities
+- [[Limo-Simulation-Activity]]
+- [[Limo-Robots-Activity]]
 
 ## Resources
 - [[Limo-Robot-Simulation-Introduction]]
