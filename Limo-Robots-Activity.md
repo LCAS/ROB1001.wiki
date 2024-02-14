@@ -5,7 +5,7 @@ Leave the wheels in differential drive mode (where the front wheels are locked a
 
 # Part 1
 
-As we did in the last workshop use the same scripts in the [ROB1001 repository](https://github.com/LCAS/ROB1001/tree/main/rob1001_ros_scripts) on the real robot to publish and subscribe to different topics on the robot and see how they work on the real robot. 
+As we did in the last class use the same scripts in the [ROB1001 repository](https://github.com/LCAS/ROB1001/tree/main/rob1001_ros_scripts) on the real robot to publish and subscribe to different topics on the robot and see how they work on the real robot. 
 
 Instructions on how to run the Python scripts are here 
 [Run-the-ROB1001-ROS-scripts](https://github.com/LCAS/ROB1001/wiki/Run-the-ROB1001-ROS-scripts)
@@ -16,7 +16,7 @@ Driving the robot with the keyboard run `ros2 run teleop_twist_keyboard teleop_t
 
 # Part 3
 
-Use the scripts you created in the last workshop on the real robot.
+Use the scripts you created in the last class on the real robot.
 1. The script to move the robot in a predefined shape (e.g a square 2x2m or circle 2m radius).
 
 2. The script that subscribed to either (or both) the lidar scan or depth camera to move the robot forward in a straight line but avoids obstacles (e.g. by stopping, or waiting until the obstacle has moved, or moving around the obstacle).
