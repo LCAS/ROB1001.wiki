@@ -23,7 +23,7 @@ The simulation runs in a docker container which includes Ubuntu OS, ROS2 and LIM
 
 ![](https://github.com/LCAS/teaching/wiki/docker-desktop.gif)
 
-Remember that all of the following steps should be undertaken in the dockerised environment accessible through the browser window or thought VS Code once connected to the docker container (not in the local PC terminal!).
+Remember that all of the following steps should be undertaken in the dockerised environment accessible through the browser window or through VS Code once connected to the docker container (not in the local PC terminal!).
 
 2. **Start the simulator**: In the dockerised environment, open the terminal and execute the following commands:
 ```
