@@ -11,7 +11,7 @@ The goal of this tutorial is to make you familiar with the LIMO robot platform w
 - Take the box and scan the QR code on it (or go to the page [Log Limo Use](https://lncn.ac/limouse)). Fill out the online form to check out the robot for your use. Remember to use the same form to check it back in when you are done!
 - This logs the robot's use so we can log any faults and know when the batteries need charging or replacing.
 
-- Keep the robot always on the floor to avoid it accidentally driving off a table!
+- **Keep the robot always on the floor to avoid it accidentally driving off a table!**
 
 ## Battery
 - Ensure you insert the battery correctly (so that the ribbon is underneath it).
