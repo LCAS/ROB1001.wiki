@@ -34,7 +34,7 @@ Everything else in this guide is to be done on the Lab PC's or your laptops not 
 2. Clone your fork to the lab PC or your laptop `git cone https://github.com/<user name>/ROB1001.git`
 3. Open VS Code and open the ROB1001 folder.
 4. In the bottom right corner a box should appear click on "Reopen in Container", this starts the container and VS Code connects to it.
-5. Start the Zenoh ROS bridge `zenoh-bridge-ros2dds -e tcp/10.82.0.XXX:8888` (you need to add your robot's IP again here!) and keep it running, don't close this terminal window.
+5. Start the Zenoh ROS bridge `zenoh-bridge-ros2dds -e tcp/10.82.0.XXX:8888` (you need to add your robot's IP here!) and keep it running, don't close this terminal window.
 6. Open another terminal tab and run `ros2 topic list -v` and you should see all the robot topics. Check which topic names are different to the simulation and which are the same.
 
 To disconnect from the robot's ROS system, simply stop the `zenoh-bridge-ros2dds` process by pressing `[Ctrl-c]` in the terminal where it is running.
