@@ -3,9 +3,8 @@ The goal of this tutorial is to make you familiar with the LIMO robot platform w
 # 1. Get to know your LIMO
 - Check the [manufacturer's webpage](https://global.agilex.ai/education/4) and read Sections 1.1-1.6 of the [manual](https://github.com/agilexrobotics/limo-doc/blob/master/Limo%20user%20manual(EN).md) whilst inspecting the real robot and its components. 
 - If you have a mobile phone, you can try out the remote controller phone app by following the instructions in [Section 1.8](https://github.com/agilexrobotics/limo-doc/blob/master/Limo%20user%20manual(EN).md#18-instructions-on-operation) of the manual.
-- 
-
-Try it out and joystick the robot around in different configurations (differential and Ackerman drives). Switch back to the differential drive at the end (orange lights).
+- The iPhone app is available from the [App Store](https://apps.apple.com/gb/app/agilex/id1602170455). Unfortunately, the Andriod app is not available on the Play Store you can side-load it from [PGYER](https://www.pgyer.com/lbDi) but it is currently unavailable.
+- Try it out and joystick the robot around in different configurations (differential and Ackerman drives). Switch back to the differential drive at the end (orange lights).
 
 # 2. Setup
 ## Get your robot and check it out
