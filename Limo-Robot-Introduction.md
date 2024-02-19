@@ -37,6 +37,23 @@ To enable the robot's touchscreen keyboard, first check if there is a small four
 
 To disconnect from the robot's ROS system, simply stop the `zenoh-bridge-ros2dds` process by pressing `[Ctrl-c]` in the terminal where it is running.
 
+## Access the embedded lite Desktop
+
+1. Click on the "Port" in VSCode, find the "novnc" port, right click on it to open the menu, and then choose either "Open in Browser" to open it outside of VSCode or "Preview in Editor" to have it open within VSCode.
+
+   <img width="735" alt="image" src="https://github.com/LCAS/ros2-teaching-ws/assets/1153084/2b0bdfa9-07ea-4238-a0b9-dd2dc8f4c111">
+
+2. (recommended) Set the desktop scaling by clicking on the settings cog and choose scaling mode "Remote Resizing" if it's not set.
+
+   <img width="292" alt="image" src="https://github.com/LCAS/ros2-teaching-ws/assets/1153084/2d9bc88e-7319-4723-968a-0aa08db026ef">
+
+3. click on "Connect" and enter the password `vscode` when prompted.
+
+   <img width="455" alt="image" src="https://github.com/LCAS/ros2-teaching-ws/assets/1153084/ddc224eb-5980-4d9a-994e-b05aa1e9fc1d">
+
+The remote desktop will just be a black empty window, use the terminal in VS Code to run ROS2 commands and start applications such as RViz as detailed in the next section.
+
+
 # 3. Basic operations
 These operations and tasks are the same as for the simulation robot to show how both the simulation and real robots work the same using ROS2.
 
