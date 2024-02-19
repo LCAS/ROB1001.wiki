@@ -30,7 +30,7 @@ To enable the robot's touchscreen keyboard, first check if there is a small four
 # 3. Remotley Connect your Lab PC or Laptop to the robot using Zenoh
 Everything else in this guide is to be done on the Lab PC's or your laptops not on the robot's computer.
 
-1. If you have not already forked the ROB1001 repository make a fork, and make sure your fork is up to date with the main LCAS repository.
+1. If you have not already forked the ROB1001 repository make a fork, and make sure your fork is up to date with the main LCAS/ROB1001 repository.
 2. Clone your fork to the lab PC or your laptop `git cone https://github.com/<user name>/ROB1001.git`
 3. Open VS Code and open the ROB1001 folder.
 4. In the bottom right corner a box should appear click on "Reopen in Container", this starts the container and VS Code connects to it.
