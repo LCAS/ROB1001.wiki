@@ -6,7 +6,7 @@ The goal of this tutorial is to make you familiar with the LIMO robot platform w
 - The iPhone app is available from the [App Store](https://apps.apple.com/gb/app/agilex/id1602170455). Unfortunately, the Android app is not available on the Play Store you can side-load it from [PGYER](https://www.pgyer.com/lbDi) but it is currently unavailable.
 - Try it out and joystick the robot around in different configurations (differential and Ackerman drives). Switch back to the differential drive at the end (orange lights).
 
-# 2. Setup
+# 2. Setup Limo Robot
 ## Get your robot and check it out
 - Take the box and scan the QR code on it (or go to the page [Log Limo Use](https://lncn.ac/limouse)). Fill out the online form to check out the robot for your use. Remember to use the same form to check it back in when you are done!
 - This logs the robot's use so we can log any faults and know when the batteries need charging or replacing.
@@ -27,13 +27,15 @@ The robot is connected wirelessly to the lab network (if it is not please ask a 
 
 To enable the robot's touchscreen keyboard, first check if there is a small four-square icon on the desktop's top bar and if yes, select `Show Onboard`.
 
-## Remotley Connect your devcontainer to the robot using Zenoh
+# 3. Remotley Connect your Lab PC or Laptop to the robot using Zenoh
+Everything else in this guide is to be done on the Lab PC's or your laptops.
+
 1. If you have not already forked the ROB1001 repository make a fork, and make sure your fork is up to date with the main LCAS repository.
 2. Clone your fork to the lab PC or your laptop `git cone https://github.com/<user name>/ROB1001.git`
 3. Open VS Code and open the ROB1001 folder.
 4. In the bottom right corner a box should appear click on "Reopen in Container", this starts the container and VS Code connects to it.
 5. Start the Zenoh ROS bridge `zenoh-bridge-ros2dds -e tcp/10.82.0.XXX:8888` (you need to add your robot's IP again here!) and keep it running, don't close this terminal window.
-6. Open another termal tab and run `ros2 topic list -v` and you should see all the robot topics. Check which topic names are different to the simulation and which are the same.
+6. Open another terminal tab and run `ros2 topic list -v` and you should see all the robot topics. Check which topic names are different to the simulation and which are the same.
 
 To disconnect from the robot's ROS system, simply stop the `zenoh-bridge-ros2dds` process by pressing `[Ctrl-c]` in the terminal where it is running.
 
@@ -54,7 +56,7 @@ To disconnect from the robot's ROS system, simply stop the `zenoh-bridge-ros2dds
 The remote desktop will just be a black empty window, use the terminal in VS Code to run ROS2 commands and start applications such as RViz as detailed in the next section.
 
 
-# 3. Basic operations
+# 4. Basic operations
 These operations and tasks are the same as for the simulation robot to show how both the simulation and real robots work the same using ROS2.
 
 1. Inspect the robot's nodes and topics by using the `ros2 node` and `ros2 topic` commands (in a new terminal, no need to source this time). When you type the command without any additional arguments, you should see all available options. Display and compare the format of the following topics `/odom`, `/scan`, `/tf` and `/camera/color/image_raw`. You might want to also refer to the official [node](https://docs.ros.org/en/foxy/Tutorials/Beginner-CLI-Tools/Understanding-ROS2-Nodes/Understanding-ROS2-Nodes.html) and [topic](https://docs.ros.org/en/foxy/Tutorials/Beginner-CLI-Tools/Understanding-ROS2-Topics/Understanding-ROS2-Topics.html) tutorials.
