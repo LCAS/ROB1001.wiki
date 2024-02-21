@@ -19,7 +19,7 @@ Driving the robot with the keyboard run `ros2 run teleop_twist_keyboard teleop_t
 Use the scripts you created in the last class on the real robot.
 1. The script to move the robot in a predefined shape (e.g a square 2x2m or circle 2m radius).
 
-2. The script that subscribed to either (or both) the lidar scan or depth camera to move the robot forward in a straight line but avoids obstacles (e.g. by stopping, or waiting until the obstacle has moved, or moving around the obstacle).
+2. The script that subscribes to either (or both) the lidar scan or depth camera to move the robot forward in a straight line but avoids obstacles (e.g. by stopping, or waiting until the obstacle has moved, or moving around the obstacle).
 
 # Part 4 (optional)
 
