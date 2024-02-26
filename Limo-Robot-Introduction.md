@@ -35,7 +35,7 @@ Everything else in this guide is to be done on the Lab PC not on the robot's com
 First log in to docker, `docker login lcas.lincoln.ac.uk`, username `lcas` and password `lincoln`.
 
 1. If you have not already forked the ROB1001 repository make a fork, and make sure your fork is up to date with the main LCAS/ROB1001 repository.
-2. Clone your fork to the lab PC or your laptop `git cone https://github.com/<user name>/ROB1001.git`, if you are using Ubuntu on the lab machine clone it to the **Desktop** or **Documents** folder.
+2. Clone your fork to the lab PC or your laptop `git clone https://github.com/<user name>/ROB1001.git`, if you are using Ubuntu on the lab machine clone it to the **Desktop** or **Documents** folder.
 3. Open VS Code and open the ROB1001 folder.
 4. In the bottom right corner a box should appear click on "Reopen in Container", this starts the container and VS Code connects to it.
 5. Start the Zenoh ROS bridge `zenoh-bridge-ros2dds -e tcp/10.82.0.XXX:8888` (you need to add your robot's IP here!) and keep it running, don't close this terminal window.
