@@ -29,21 +29,20 @@ The robot is connected wirelessly to the lab network (if it is not please ask a 
 
 To enable the robot's touchscreen keyboard, first check if there is a small four-square icon on the desktop's top bar and if yes, select `Show Onboard`.
 
-# 3. Remotley Connect your Lab PC or Laptop to the robot using Zenoh
-Everything else in this guide is to be done on the Lab PC not on the robot's computer.
+# 3. Remotely Connect your Lab PC or Laptop to the robot using Zenoh
+This section explains how to connect to the robot remotely, being able to develop and run code from the Lab PC.
 
-First log in to docker, `docker login lcas.lincoln.ac.uk`, username `lcas` and password `lincoln`.
+1. In the Lab PC, log in to docker, `docker login lcas.lincoln.ac.uk`, username `lcas` and password `lincoln`.
+2. If you have not already forked the ROB1001 repository make a fork, and make sure your fork is up to date with the main LCAS/ROB1001 repository.
+3. Clone your fork to the lab PC or your laptop `git clone https://github.com/<user name>/ROB1001.git`, if you are using Ubuntu on the lab machine clone it to the **Desktop** or **Documents** folder.
+4. Open VS Code and open the ROB1001 folder.
+5. In the bottom right corner a box should appear click on "Reopen in Container", this starts the container and VS Code connects to it.
+6. Start the Zenoh ROS bridge `zenoh-bridge-ros2dds -e tcp/10.82.0.XXX:8888` (you need to add your robot's IP here!) and keep it running, don't close this terminal window.
+7. Open another terminal tab and run `ros2 topic list -v` and you should see all the robot topics. Check which topic names are different to the simulation and which are the same.
+8. To disconnect from the robot's ROS system, simply stop the `zenoh-bridge-ros2dds` process by pressing `[Ctrl-c]` in the terminal where it is running.
 
-1. If you have not already forked the ROB1001 repository make a fork, and make sure your fork is up to date with the main LCAS/ROB1001 repository.
-2. Clone your fork to the lab PC or your laptop `git clone https://github.com/<user name>/ROB1001.git`, if you are using Ubuntu on the lab machine clone it to the **Desktop** or **Documents** folder.
-3. Open VS Code and open the ROB1001 folder.
-4. In the bottom right corner a box should appear click on "Reopen in Container", this starts the container and VS Code connects to it.
-5. Start the Zenoh ROS bridge `zenoh-bridge-ros2dds -e tcp/10.82.0.XXX:8888` (you need to add your robot's IP here!) and keep it running, don't close this terminal window.
-6. Open another terminal tab and run `ros2 topic list -v` and you should see all the robot topics. Check which topic names are different to the simulation and which are the same.
-
-To disconnect from the robot's ROS system, simply stop the `zenoh-bridge-ros2dds` process by pressing `[Ctrl-c]` in the terminal where it is running.
-
-## Access the embedded lite Desktop
+## Access the embedded lite Desktop 
+This subsection is required only for visualization purposes (e.g. to use rviz2)
 
 1. Click on the "Port" in VSCode, find the "novnc" port, right click on it to open the menu, and then choose either "Open in Browser" to open it outside of VSCode or "Preview in Editor" to have it open within VSCode.
 
@@ -59,13 +58,34 @@ To disconnect from the robot's ROS system, simply stop the `zenoh-bridge-ros2dds
 
 The remote desktop will just be a black empty window, use the terminal in VS Code to run ROS2 commands and start applications such as RViz as detailed in the next section.
 
+# 4. Remotely Connect your Lab PC or Laptop to the robot using SSH or VNC
+This section explains how to connect to the robot remotely, but unlike section 3, here you are developing and running code from the robot PC.
 
-# 4. Basic operations
+## Remote connection using VNC
+Open the VSC on the lab PC and head to the VNC tab (install `vnc-extension` in the Extensions tab if required). Add _limo_IP_ as a server address and connect. You should now see the robot's desktop on your PC monitor and be able to interact with the robot remotely by typing and using the mouse on your PC!
+
+## Remote connection using SSH
+Connect to the robot using SSH. In VSC, first, connect to the robot by SSH (install `Remote - SSH` in the Extensions tab if required):
+1. Show All Commands (`Ctrl` + `Shift` + `P`) and then start typing `Remote-SSH: Connect to Host…`.  
+2. `Add New SSH Host..` `ssh agilex@limo_IP` and `Select SSH configuration file to update:` select `.ssh/config`.
+3. Press `Connect` in the `Host added!` window.
+4. Specify remote platform: `Linux` and enter password: `agx`.
+
+You should be now remotely connected to the robot.
+
+## Build and run the ROS2 container in the Robot PC
+The ROS2 functionality for the LIMO robots is wrapped up into a docker container which is provided through [limo_ros2](https://github.com/LCAS/limo_ros2) repository. To connect to the docker in VSC, in Explorer (`Ctrl` + `Shift` + `E`) choose `Open Folder` and check if the `limo_ros2` folder exists on the robot. 
+  * If yes, scroll down and select that folder from the list. Then pull any potential changes from the `limo_ros2` repository by issuing the `git pull` command from the terminal. 
+  * If no, choose `Clone Repository` instead and provide `https://github.com/LCAS/limo_ros2` as the address. Wait for the files to download.
+
+Now, VSC will detect the docker environment in `limo_ros2` and will ask you for the folder to be `Reopen in Container`. This step might take some time to complete if your docker image needs to be pulled first, but after that first time, it should generally not take too long. At the end, your ROS2 docker container is up and running and you can use it as a separate remote machine from VSC. 
+
+# 5. Basic operations
 These operations and tasks are the same as for the simulation robot to show how both the simulation and real robots work the same using ROS2.
 
 1. Inspect the robot's nodes and topics by using the `ros2 node` and `ros2 topic` commands (in a new terminal, no need to source this time). When you type the command without any additional arguments, you should see all available options. Display and compare the format of the following topics `/odom`, `/scan`, `/tf` and `/camera/color/image_raw`. You might want to also refer to the official [node](https://docs.ros.org/en/foxy/Tutorials/Beginner-CLI-Tools/Understanding-ROS2-Nodes/Understanding-ROS2-Nodes.html) and [topic](https://docs.ros.org/en/foxy/Tutorials/Beginner-CLI-Tools/Understanding-ROS2-Topics/Understanding-ROS2-Topics.html) tutorials.
 
-2. Now, let us use the graphical visualiser [RVIZ](https://github.com/ros2/rviz) to look at the robot and its sensor topics. Start by typing `rviz2 -d rob1001_ros_scripts/rviz/limo.rviz` which uses a pre-defined configuration file, and you should see the interface with a robot model and its sensor data displayed. To get familiar with the interface, adjust the laser scan visualisation options and see how these affect the output. Try to add new visualisation for sensors not included in the provided configuration (e.g. odometry).
+2. Now, let us use the graphical visualizer [RVIZ](https://github.com/ros2/rviz) to look at the robot and its sensor topics. Start by typing `rviz2 -d rob1001_ros_scripts/rviz/limo.rviz` which uses a pre-defined configuration file, and you should see the interface with a robot model and its sensor data displayed. To get familiar with the interface, adjust the laser scan visualization options and see how these affect the output. Try to add new visualization for sensors not included in the provided configuration (e.g. odometry).
 
 3. Teleoperation. Leave running. In a new terminal start the keyboard teleoperation node `ros2 run teleop_twist_keyboard teleop_twist_keyboard` and drive the robot around using the keyboard.
 
