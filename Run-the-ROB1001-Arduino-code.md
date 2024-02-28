@@ -28,6 +28,7 @@ For running `serial_example_3` in the `robot PC`, it is necessary to complete th
 git clone https://github.com/<username>/ROB1001.git
 ```
 Note: the password for the user within the container is `ros`. 
+
 4. To be able to use Arduino code within the container, it is necessary to install `pyserial`:
 ```
 pip install pyserial
@@ -36,16 +37,16 @@ pip install pyserial
 ```
 sudo chmod 666 <port_name> 
 ```
-5. Finally, go to the folder `rob1001_arduino_code/serial_example_3` and run the python script within it:
+6. Finally, go to the folder `rob1001_arduino_code/serial_example_3` and run the python script within it:
 ```
 python3 serial_example_3.py
 ```
-6. You should be able to see the counter and alert values being printed in the terminal. You can also check the topics that are being published by using any of the following commands on another terminal:
+7. You should be able to see the counter and alert values being printed in the terminal. You can also check the topics that are being published by using any of the following commands on another terminal:
 ```
 ros2 topic echo /counter
 ros2 topic echo /alert
 ```
-7. To change the message published in the topic `/alert` (red, yellow, or green) you can use any of the following commands on another terminal.
+8. To change the message published in the topic `/alert` (red, yellow, or green) you can use any of the following commands on another terminal.
 ```
 ros2 topic pub -r 10 /alert std_msgs/String 'data: yellow' 
 ros2 topic pub --once /alert std_msgs/String 'data: red'
