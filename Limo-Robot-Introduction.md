@@ -73,6 +73,12 @@ Connect to the robot using SSH. In VSC, first, connect to the robot by SSH (inst
 
 You should be now remotely connected to the robot.
 
+Once you are remotely connected to the robot, to open the container that is currently running ROS2 on the robot, you need to use the command:
+```
+docker exec -it agilex-limo-drivers-1 bash
+```
+If you want to leave from the container you need to use (`Ctrl` + `D`).
+
 # 5. Basic operations
 These operations and tasks are the same as for the simulation robot to show how both the simulation and real robots work the same using ROS2.
 
