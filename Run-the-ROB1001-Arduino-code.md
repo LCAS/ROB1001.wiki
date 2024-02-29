@@ -22,9 +22,13 @@ python3 <python_file_name.py>
 
 For running `serial_example_3` in the `robot PC`, it is necessary to complete the following instructions:
 1. Using VScode on the lab PC, establish a remote connection with the robot (using SSH or VNC) by following the instructions [here](https://github.com/LCAS/ROB1001/wiki/Limo-Robot-Introduction) (see Section 4).
-2. Once you are remotely connected to the robot, open the container with the ROS2 functionalities following the instructions [here](https://github.com/LCAS/ROB1001/wiki/Limo-Robot-Introduction) (see Section 4).
+2. Once you are remotely connected to the robot, open the container that is currently running by using:
+```
+docker exec -it agilex-limo-drivers-1 bash
+```
 3. Once you are within the container running in the robot, clone your fork of the module repository:
 ```
+cd /home/ros/
 git clone https://github.com/<username>/ROB1001.git
 ```
 Note: the password for the user within the container is `ros`. 
@@ -33,7 +37,7 @@ Note: the password for the user within the container is `ros`.
 ```
 pip install pyserial
 ```
-5. To be able to connect to the Arduino board connected to the robot, it is necessary to permit to use of the specific serial port (e.g. /dev/ttyUSB0). 
+5. To be able to connect to the Arduino board connected to the robot, it is necessary to permit to use of the specific serial port (e.g. /dev/ttyACM0). 
 ```
 sudo chmod 666 <port_name> 
 ```
