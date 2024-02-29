@@ -73,13 +73,6 @@ Connect to the robot using SSH. In VSC, first, connect to the robot by SSH (inst
 
 You should be now remotely connected to the robot.
 
-## Build and run the ROS2 container in the Robot PC
-The ROS2 functionality for the LIMO robots is wrapped up into a docker container which is provided through [limo_ros2](https://github.com/LCAS/limo_ros2) repository. To connect to the docker in VSC, in Explorer (`Ctrl` + `Shift` + `E`) choose `Open Folder` and check if the `limo_ros2` folder exists on the robot. 
-  * If yes, scroll down and select that folder from the list. Then pull any potential changes from the `limo_ros2` repository by issuing the `git pull` command from the terminal. 
-  * If no, choose `Clone Repository` instead and provide `https://github.com/LCAS/limo_ros2` as the address. Wait for the files to download.
-
-Now, VSC will detect the docker environment in `limo_ros2` and will ask you for the folder to be `Reopen in Container`. This step might take some time to complete if your docker image needs to be pulled first, but after that first time, it should generally not take too long. At the end, your ROS2 docker container is up and running and you can use it as a separate remote machine from VSC. 
-
 # 5. Basic operations
 These operations and tasks are the same as for the simulation robot to show how both the simulation and real robots work the same using ROS2.
 
