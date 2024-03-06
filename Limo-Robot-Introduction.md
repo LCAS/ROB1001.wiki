@@ -76,7 +76,7 @@ You should be now remotely connected to the robot.
 ## Opening the ROS2 container running in the robot
 Once you are remotely connected to the robot (using VNC or SSH), to open the container that is currently running ROS2 in the robot, you need to use the command:
 ```
-docker exec -it agilex-limo-drivers-1 bash
+docker exec -it agilex-limo_drivers-1 bash
 ```
 If you want to leave from the container you need to use (`Ctrl` + `D`).
 
