@@ -24,7 +24,7 @@ For running `serial_example_3` in the `robot PC`, it is necessary to complete th
 1. Using VScode on the lab PC, establish a remote connection with the robot (using SSH or VNC) by following the instructions [here](https://github.com/LCAS/ROB1001/wiki/Limo-Robot-Introduction) (see Section 4).
 2. Once you are remotely connected to the robot, open the container that is currently running by using:
 ```
-docker exec -it agilex-limo-drivers-1 bash
+docker exec -it agilex-limo_drivers-1 bash
 ```
 3. Once you are within the container running in the robot, clone your fork of the module repository:
 ```
