@@ -37,5 +37,5 @@ The objective of this simulation is to make the robots deliver items from their 
 Implement a method for the robots to "carry" items and create variables in the code that define how many items are to be delivered, how many the robot is currently carrying, how many that robot has delivered and how many items the robot can carry. For example; remaining_items, current_items, carrying_capacity , and delivered_items.
 The robot may need to make several trips from the start to the goal locations.
 
-An example of the graphical representation of the robots and humans in the simulation 
+An example of the graphical representation of the robots and humans in the simulation.
 ![image](https://github.com/LCAS/ROB1001/assets/6209386/9e2009fd-1562-4ef0-9e34-00a5f6b4cdf4)
