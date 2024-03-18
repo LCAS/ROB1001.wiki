@@ -1,0 +1,41 @@
+# Setup
+
+Netlogo is installed on the lab computers in Ubuntu.
+
+The example Netlogo code ([four_robots_time_delay.nlogo](https://github.com/jondave/ROB1001/blob/main/rob10001_netlogo_code/four_robots_time_delay.nlogo)) is a simple multi-robot simulation, containing four robots (turtles), four home locations and one goal location.
+
+Simulation
+- At the start of the simulation, the four robots are at their home locations in the four corners (white squares).
+- One by one the robots move towards the goal (the yellow circle at the centre).
+- When the robot reaches the goal it waits for 10 ticks then turns around and returns to its home location.
+- When the robot reaches its home location the next robot moves towards the goal and so on until the fourth robot returns home.
+
+Buttons
+- Press setup to set up the simulation.
+- Go one step moves the simulation forward by one tick step.
+- Run simulation runs the simulation forever.
+
+![image](https://github.com/LCAS/ROB1001/assets/6209386/8b74ec90-7ed3-42c8-a963-1ad12571f2bb)
+
+When running the simulation make sure to set the speed to slower so the simulation doesn't run too fast.
+
+![image](https://github.com/LCAS/ROB1001/assets/6209386/e76e5488-fb45-4fb4-92e7-44bbaf5a5210)
+
+## Part 1
+
+Run the example Netlogo code ([four_robots_time_delay.nlogo](https://github.com/jondave/ROB1001/blob/main/rob10001_netlogo_code/four_robots_time_delay.nlogo)) run the simulation and see how the code works.
+
+Add to the example Netlogo code and create the human agents.
+- One human in each corner at the robot's home location.
+- One human in the centre at the goal
+- Create a graphic representation that distinguishes humans from robots.
+
+## Part 2
+
+The objective of this simulation is to make the robots deliver items from their start positions to the person at the centre who will unload the items. 
+
+Implement a method for the robots to "carry" items and create variables in the code that define how many items are to be delivered, how many the robot is currently carrying, how many that robot has delivered and how many items the robot can carry. For example; remaining_items, current_items, carrying_capacity , and delivered_items.
+The robot may need to make several trips from the start to the goal locations.
+
+An example of the graphical representation of the robots and humans in the simulation 
+![image](https://github.com/LCAS/ROB1001/assets/6209386/9e2009fd-1562-4ef0-9e34-00a5f6b4cdf4)
