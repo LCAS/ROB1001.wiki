@@ -2,7 +2,7 @@
 
 Netlogo is installed on the lab computers in Ubuntu.
 
-The example Netlogo code ([four_robots_time_delay.nlogo](https://github.com/jondave/ROB1001/blob/main/rob10001_netlogo_code/four_robots_time_delay.nlogo)) is a simple multi-robot simulation, containing four robots (turtles), four home locations and one goal location.
+The example Netlogo code ([four_robots_time_delay.nlogo](https://github.com/LCAS/ROB1001/blob/main/rob10001_netlogo_code/four_robots_time_delay.nlogo)) is a simple multi-robot simulation, containing four robots (turtles), four home locations and one goal location.
 
 Simulation
 - At the start of the simulation, the four robots are at their home locations in the four corners (white squares).
@@ -23,7 +23,7 @@ When running the simulation make sure to set the speed to slower so the simulati
 
 ## Part 1
 
-Run the example Netlogo code ([four_robots_time_delay.nlogo](https://github.com/jondave/ROB1001/blob/main/rob10001_netlogo_code/four_robots_time_delay.nlogo)) run the simulation and see how the code works.
+Run the example Netlogo code ([four_robots_time_delay.nlogo](https://github.com/LCAS/ROB1001/blob/main/rob10001_netlogo_code/four_robots_time_delay.nlogo)) run the simulation and see how the code works.
 
 Add to the example Netlogo code and create the human agents.
 - One human in each corner at the robot's home location.
