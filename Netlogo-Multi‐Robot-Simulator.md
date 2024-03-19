@@ -34,7 +34,14 @@ Add to the example Netlogo code and create the human agents.
 
 The objective of this simulation is to make the robots deliver items from their start positions to the person at the centre who will unload the items. 
 
-Implement a method for the robots to "carry" items and create variables in the code that define how many items are to be delivered, how many the robot is currently carrying, how many that robot has delivered and how many items the robot can carry. For example; remaining_items, current_items, carrying_capacity , and delivered_items.
+Implement a method for the robots to "carry" items and create variables in the code that define:
+- How many items each robot will deliver.
+- How many items each robot can carry at each time. 
+- How many items each robot is currently carrying.
+- How many items each robot has delivered.
+- A way to view the number of items left to be delivered and that has been delivered.
+
+For example; remaining_items, current_items, carrying_capacity and delivered_items.
 The robot may need to make several trips from the start to the goal locations.
 
 An example of the graphical representation of the robots and humans in the simulation.
