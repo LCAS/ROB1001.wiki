@@ -39,7 +39,7 @@ Implement a method for the robots to "carry" items and create variables in the c
 - How many items each robot can carry at each time. 
 - How many items each robot is currently carrying.
 - How many items each robot has delivered.
-- A way to view the number of items left to be delivered and that has been delivered.
+- A way to show the number of items left to be delivered and that has been delivered.
 
 For example; remaining_items, current_items, carrying_capacity and delivered_items.
 The robot may need to make several trips from the start to the goal locations.
