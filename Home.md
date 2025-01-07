@@ -21,4 +21,4 @@ If you would like to set up your own PC to work with the Limo robots simulator (
 - [ROS2 Cheat Sheet](https://github.com/LCAS/ROB1001/blob/main/documents/ROS2%20Cheat%20Sheet.pdf)
 
 ## Troubleshooting
-[[Troubleshooting LIMOs]]
+[[Troubleshooting-Limo-Robots]]
