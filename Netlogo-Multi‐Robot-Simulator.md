@@ -6,7 +6,7 @@ The example Netlogo code ([four_robots_time_delay.nlogo](https://github.com/LCAS
 
 Simulation
 - At the start of the simulation, the four robots are at their home locations in the four corners (white squares).
-- One by one the robots move towards the goal (the yellow circle at the centre).
+- One by one the robots move towards the goal (the yellow circle at the center).
 - When the robot reaches the goal it waits for 10 ticks then turns around and returns to its home location.
 - When the robot reaches its home location the next robot moves towards the goal and so on until the fourth robot returns home.
 
@@ -21,28 +21,28 @@ When running the simulation make sure to set the speed to slower so the simulati
 
 ![image](https://github.com/LCAS/ROB1001/assets/6209386/e76e5488-fb45-4fb4-92e7-44bbaf5a5210)
 
-## Part 1
+## Complete the code: Part 1
 
 Run the example Netlogo code ([four_robots_time_delay.nlogo](https://github.com/LCAS/ROB1001/blob/main/rob10001_netlogo_code/four_robots_time_delay.nlogo)) run the simulation and see how the code works.
 
-Add to the example Netlogo code and create the human agents.
+Add to the example the necessary code to create human agents.
 - One human in each corner at the robot's home location.
-- One human in the centre at the goal
+- One human in the center at the goal.
 - Create a graphic representation that distinguishes humans from robots.
 
-## Part 2
+## Complete the code: Part 2
 
-The objective of this simulation is to make the robots deliver items from their start positions to the person at the centre who will unload the items. 
+Once human agents have been created, the objective of the final simulation is to make the robots deliver items from their home positions to the goal position at the center. 
 
 Implement a method for the robots to "carry" items and create variables in the code that define:
 - How many items each robot will deliver.
 - How many items each robot can carry at each time. 
 - How many items each robot is currently carrying.
 - How many items each robot has delivered.
-- A way to show the number of items left to be delivered and that has been delivered.
+- A way to show the number of items left to be delivered and that have been delivered.
 
 For example; remaining_items, current_items, carrying_capacity and delivered_items.
-The robot may need to make several trips from the start to the goal locations.
+The robots may need to make several trips from the start to the goal locations.
 
-An example of the graphical representation of the robots and humans in the simulation.
+An example of the graphical representation of the robots and humans in the final simulation.
 ![Screenshot 2024-03-18 152258](https://github.com/LCAS/ROB1001/assets/6209386/31c15e47-046e-4fc5-bccf-269a5293ad07)
