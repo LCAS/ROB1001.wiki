@@ -24,10 +24,27 @@ The goal of this tutorial is to make you familiar with the LIMO robot platform w
 ## Power down
 - Press and hold the power button for about 5 seconds (until it beeps) to turn the robot off again.
 
-## IP address
-The robot is connected wirelessly to the lab network (if it is not please ask a member of staff for details). To establish a connection with your LIMO, we need to find out its IP address. Open the terminal and type `ip a` using the robot's touchscreen keyboard (see next paragraph on how to switch it on). Note the `inet` address associated with the `wlan0` device. Write this IP address down. You will need to repeat that procedure at the start of each session. It should be something like `10.82.0.XXX`, where `XXX` is a number between 2 and 254. The IP address should stay always the same as long as you are using the same robot.
+## Zenoh Container
 
-To enable the robot's touchscreen keyboard, first check if there is a small four-square icon on the desktop's top bar and if yes, select `Show Onboard`.
+The robot uses Docker under the hood to run the ROS2 environment. Don't worry — you don't need to know everything about it. You just need to know that docker is a box that the ROS2 environment runs in. And we need it to be running so we can connect to the robot.
+
+This container is called the 'Zenoh Container' as it makes use of [Zenoh](https://github.com/eclipse-zenoh/zenoh-plugin-dds) which is a tool we are going to be using to share data between the robot and the developer machine. 
+
+If you've previously used ROS1, you would use "ROS_MASTER" to establish a client-server relationship with the robot. However, in ROS2, the system has shifted to using [DDS (Data Distribution Service)](https://design.ros2.org/articles/ros_on_dds.html), which enables decentralized communication and coordination. DDS allows for more flexible and scalable control, facilitating the management of multiple robots in a coordinated fleet without relying on a single server. This does not work in our setting, so we are using Zenoh as a replacement for DDS.
+
+On the display on the back of the Limo, you should now see a screen which tells you the state of the robot.
+
+![image](https://github.com/user-attachments/assets/380c8746-06e9-496a-9948-251f3be387b3)
+
+The hostname is displayed in big text, and it is the serial number of the Limo. We use this to track and maintain the robots we have.
+
+The IP is the numbers that start with `10.82.0.x`, you will need to use this to connect to the Limo from your developer machine.
+
+Then you will see some text which shows the state of the container.
+
+- If the container is `running` you can continue with the next steps.
+- If the container is `shutdown` you will need to start the container. You should see on the desktop a blue icon that says 'Zenoh Docker On' press this, and wait a few seconds. It will then update to say it is running. Once it is running — you can continue.
+- If the container is in a `error` state, ask for some help from the staff in the room. But, you may be able to resolve it by turning 'Zenoh Docker' off and then back on again.
 
 # 3. Remotely Connect your Lab PC or Laptop to the robot using Zenoh
 This section explains how to connect to the robot remotely, being able to develop and run code from the Lab PC.
