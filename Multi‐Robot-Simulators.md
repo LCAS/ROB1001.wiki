@@ -1,6 +1,6 @@
-# Setup
+# NetLogo Simulator
 
-Netlogo is installed on the lab computers in Ubuntu.
+NetLogo is installed on the lab computers in Ubuntu. You can download it from their official ([website](https://ccl.northwestern.edu/netlogo/)). 
 
 The example Netlogo code ([four_robots_time_delay.nlogo](https://github.com/LCAS/ROB1001/blob/main/rob10001_netlogo_code/four_robots_time_delay.nlogo)) is a simple multi-robot simulation, containing four robots (turtles), four home locations and one goal location.
 
@@ -46,3 +46,6 @@ The robots may need to make several trips from the start to the goal locations.
 
 An example of the graphical representation of the robots and humans in the final simulation.
 ![Screenshot 2024-03-18 152258](https://github.com/LCAS/ROB1001/assets/6209386/31c15e47-046e-4fc5-bccf-269a5293ad07)
+
+# Python Simulator
+An alternative version of the NetLogo simulator described above is also provided in Python language. The Python code ([four_robots_simulation_template.py](https://github.com/LCAS/ROB1001/blob/main/rob1001_python_simulator_code/four_robots_simulation_template.py)) provides a basic template that can be expanded/completed following the steps mentioned above.
