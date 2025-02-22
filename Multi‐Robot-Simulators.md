@@ -1,6 +1,6 @@
 # NetLogo Simulator
 
-NetLogo is installed on the lab computers in Ubuntu. You can download it from their official ([website](https://ccl.northwestern.edu/netlogo/)). 
+NetLogo is installed on the lab computers in Ubuntu. You can download it from their official [website](https://ccl.northwestern.edu/netlogo/). 
 
 The example Netlogo code ([four_robots_time_delay.nlogo](https://github.com/LCAS/ROB1001/blob/main/rob10001_netlogo_code/four_robots_time_delay.nlogo)) is a simple multi-robot simulation, containing four robots (turtles), four home locations and one goal location.
 
