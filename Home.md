@@ -7,7 +7,7 @@ If you would like to set up your own PC to work with the Limo robots simulator (
 ## Activities
 - [[Limo-Simulation-Activity]]
 - [[Limo-Robots-Activity]]
-- [[Netlogo-Multi‐Robot-Simulator]]
+- [[Multi-Robot-Simulators]]
 
 ## Resources
 - [[Limo-Robot-Simulation-Introduction]]
